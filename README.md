@@ -1,28 +1,40 @@
-# ChatGPT Performance Manager
+# TurboThread — AI Chat Performance Optimizer
 
-ChatGPT Performance Manager is a local-first Chrome extension for improving browser-side responsiveness in long ChatGPT conversations.
+TurboThread is a local-first Chrome extension for reducing browser-side rendering pressure in long AI chat conversations. Version `0.4.1` currently supports ChatGPT at `https://chatgpt.com/*`.
 
-The current production version focuses on two modes:
+Arabic product identity:
 
-- Safe: conservative local rendering optimizations.
-- Balanced: optional local optimizations with guarded fallback to Safe.
+**TurboThread — محسّن أداء محادثات AI**
 
-The extension runs only on `https://chatgpt.com/*` and stores its settings locally in Chrome extension storage.
+## Privacy Policy
+
+The public privacy policy for Chrome Web Store item `hfbiicpfmdlgddbkhjfbjpiefdbjdaeb` is available directly here:
+
+https://github.com/ankarawi-org/chatgpt-performance-manager-public/blob/main/PRIVACY.md
+
+## Current production modes
+
+- Safe
+- Balanced
+- Turbo
+- Adaptive
 
 ## Privacy summary
 
-- No analytics.
-- No external telemetry.
+- No analytics or telemetry.
 - No advertising tracking.
+- No external backend required for production functionality.
 - No remote code.
-- No conversation content transmission.
+- No conversation-content transmission.
 - No credential, cookie, token, or account-data transmission.
 - No server-side ChatGPT history modification.
 - No message-send interception.
+- Local settings are stored only through Chrome's `storage` permission.
 
-ChatGPT Performance Manager is an independent project and is not affiliated with or endorsed by OpenAI.
+## Support
 
-## Links
+Public issue tracker:
 
-- Privacy Policy: https://github.com/ankarawi-org/chatgpt-performance-manager-public/blob/main/PRIVACY.md
-- Support: https://github.com/ankarawi-org/chatgpt-performance-manager-public/issues
+https://github.com/ankarawi-org/chatgpt-performance-manager-public/issues
+
+TurboThread is an independent project and is not affiliated with or endorsed by OpenAI or any supported AI platform provider.
