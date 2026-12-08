@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: TurboThread Support Guide
+    url: https://github.com/ankarawi/turbothread-support/blob/main/SUPPORT.md
+    about: Read the TurboThread troubleshooting and support guide.
