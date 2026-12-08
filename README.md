@@ -1,6 +1,6 @@
 # TurboThread — AI Chat Performance Optimizer
 
-TurboThread is a local-first Chrome extension for reducing browser-side rendering pressure in long AI chat conversations. Version `0.4.1` currently supports ChatGPT at `https://chatgpt.com/*`.
+TurboThread is a local-first Chrome extension for reducing browser-side rendering pressure in long AI chat conversations. The current public Chrome Web Store listing is version `0.4.2` and supports ChatGPT at `https://chatgpt.com/*`.
 
 Arabic product identity:
 
@@ -33,8 +33,16 @@ https://github.com/ankarawi-org/chatgpt-performance-manager-public/blob/main/PRI
 
 ## Support
 
+Current public support guide:
+
+https://github.com/ankarawi/turbothread-support/blob/main/SUPPORT.md
+
 Public issue tracker:
 
-https://github.com/ankarawi-org/chatgpt-performance-manager-public/issues
+https://github.com/ankarawi/turbothread-support/issues
+
+Email: contact@ankarawi.com
+
+The Chrome Web Store support link still points to this legacy repository until its listing is updated.
 
 TurboThread is an independent project and is not affiliated with or endorsed by OpenAI or any supported AI platform provider.
